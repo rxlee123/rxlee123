@@ -13,6 +13,18 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 | [rag-eval-core](https://github.com/rxlee123/rag-eval-core) | Measures Recall@k and MRR@k on recorded search results. | [RAG & Chunking Eval · $19](https://rxlee3.gumroad.com/l/svysul) |
 | **Complete 5-in-1 Suite Bundle** | All five Pro kits in one download. Save $52 compared with buying separately. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
 
+## Free MIT GitHub Actions (CI Gates)
+
+Open a workflow example to see the required files and configure thresholds.
+
+| CI gate | Workflow example | Optional upgrade |
+| --- | --- | --- |
+| AgentEval CI Regression Gate | [`rxlee123/agent-eval-action@v1`](https://github.com/rxlee123/agent-eval-action) | [AgentEval Pro Kit · $19](https://rxlee3.gumroad.com/l/zslfej) |
+| LLM Token Budget & Retry-Storm Gate | [`rxlee123/llm-cost-gate-action@v1`](https://github.com/rxlee123/llm-cost-gate-action) | [LLM Cost Pro Kit · $19](https://rxlee3.gumroad.com/l/qnrdk) |
+| RAG Recall/MRR/nDCG CI Gate | [`rxlee123/rag-eval-action@v1`](https://github.com/rxlee123/rag-eval-action) | [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) |
+
+**[Get the Complete 5-in-1 Suite Bundle · $39](https://rxlee3.gumroad.com/l/qklfjg)**
+
 ## Data & research monitors
 
 | Project | Tracks | License |
