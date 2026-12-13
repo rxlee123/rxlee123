@@ -15,9 +15,11 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 
 ## Engineering Guides
 
-- [Test an MCP read policy and response masking](https://github.com/rxlee123/mcp-guard-core/blob/main/docs/guides/mcp-guard-adversarial-testing.md)
-- [Catch a missing retry with an ordered tool trace](https://github.com/rxlee123/agent-eval-core/blob/main/docs/guides/agent-eval-ci-regression-gates.md)
-- [Catch a retry storm that passes a dollar budget](https://github.com/rxlee123/llm-cost-core/blob/main/docs/guides/llm-cost-retry-storm-ci-gates.md)
+- [Test an MCP read policy and response masking](https://github.com/rxlee123/mcp-guard-core/blob/main/docs/guides/mcp-guard-adversarial-testing.md) · [Gist](https://gist.github.com/rxlee123/83c741e1ec8a609e9831c68a030f5f8c)
+- [Catch a missing retry with an ordered tool trace](https://github.com/rxlee123/agent-eval-core/blob/main/docs/guides/agent-eval-ci-regression-gates.md) · [Gist](https://gist.github.com/rxlee123/81c4d2f3183ae8e303b00d1e8dd15867)
+- [Catch a retry storm that passes a dollar budget](https://github.com/rxlee123/llm-cost-core/blob/main/docs/guides/llm-cost-retry-storm-ci-gates.md) · [Gist](https://gist.github.com/rxlee123/cacb2466c7ff126f2214d3a2936a5926)
+- [Catch a chunking regression that Recall@3 and MRR miss](https://github.com/rxlee123/rag-eval-core/blob/main/docs/guides/rag-chunking-eval-ci-gates.md) · [Gist](https://gist.github.com/rxlee123/ef1b7b21bccb4a49c3aac871a2c43433)
+- [Check the same MCP tool contract over stdio and HTTP POST](https://github.com/rxlee123/mcp-server-starter-core/blob/main/docs/guides/mcp-server-production-contracts.md) · [Gist](https://gist.github.com/rxlee123/544489eedc1ab6bcd2bac57947056627)
 
 ## Free MIT GitHub Actions (CI Gates)
 
