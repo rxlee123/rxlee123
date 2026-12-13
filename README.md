@@ -7,7 +7,7 @@
 
 ## Official MCP Registry + GHCR servers
 
-All ten servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
+All ten servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`, or inspect and deploy any of them from the [Glama listing set](https://glama.ai/mcp/servers/rxlee123) (one page per server, each with an [MCP Inspector](https://glama.ai/mcp/inspector) hand-off):
 
 - **[io.github.rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.0`
 - **[io.github.rxlee123/mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server)** — `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0`
@@ -47,6 +47,8 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [Check the same MCP tool contract over stdio and HTTP POST](https://github.com/rxlee123/mcp-server-starter-core/blob/main/docs/guides/mcp-server-production-contracts.md) · [Gist](https://gist.github.com/rxlee123/544489eedc1ab6bcd2bac57947056627)
 - [Find the slow step in a multi-step agent tool loop](https://github.com/rxlee123/agent-trace-core/blob/main/docs/guides/agent-trace-flamegraph-debugging.md) · [Gist](https://gist.github.com/rxlee123/19b337175333c36934224767084049de)
 - [Catch structured-output regressions across prompt versions in CI](https://github.com/rxlee123/prompt-diff-core/blob/main/docs/guides/prompt-diff-structured-output-ci.md) · [Gist](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
+- [Test any MCP server's stdio contract with a stdlib-only JSON-RPC harness](https://github.com/rxlee123/mcp-server-starter-core) · [Gist: `mcp_stdio_harness.py`](https://gist.github.com/rxlee123/aaf2970d3edab0b02518839c84a1ce0c)
+- [Gate agent PRs on schema drift, cost, and retry ratio with one workflow](https://github.com/rxlee123/prompt-diff-mcp-server) · [Gist: `agent-gates.yml`](https://gist.github.com/rxlee123/f07b02252b4582c448b61f45a00ab016)
 
 ## Free Interactive Browser Tools
 
