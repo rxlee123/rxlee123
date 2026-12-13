@@ -57,7 +57,6 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
 - [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
 - [MCP Breaking-Change & Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
-- [Agent CI Workflow Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html): pick Python 3.11-3.13, trigger branches, CI gates and MCP Registry servers, then copy or download a valid `agent-ci.yml` and `.mcp.json`.
 - [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html): diff base vs candidate prompts and JSON schemas, flag dropped {{variables}} and breaking schema changes, validate a sample output.
 
 ## Latest open-source tools
