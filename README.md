@@ -23,6 +23,14 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 - [Find the slow step in a multi-step agent tool loop](https://github.com/rxlee123/agent-trace-core/blob/main/docs/guides/agent-trace-flamegraph-debugging.md) · [Gist](https://gist.github.com/rxlee123/19b337175333c36934224767084049de)
 - [Catch structured-output regressions across prompt versions in CI](https://github.com/rxlee123/prompt-diff-core/blob/main/docs/guides/prompt-diff-structured-output-ci.md) · [Gist](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
 
+## Free Interactive Browser Tools
+
+Run in your browser with sample data loaded. No sign-up, no uploads.
+
+- [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
+- [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
+- [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
+
 ## Free MIT GitHub Actions (CI Gates)
 
 Open a workflow example to see the required files and configure thresholds.
@@ -34,6 +42,7 @@ Open a workflow example to see the required files and configure thresholds.
 | RAG Recall/MRR/nDCG CI Gate | [`rxlee123/rag-eval-action@v1`](https://github.com/rxlee123/rag-eval-action) | [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) |
 | MCP Contract Lint | [`rxlee123/mcp-contract-lint-action@v1`](https://github.com/rxlee123/mcp-contract-lint-action) | [MCP Server Production Starter · $19](https://rxlee3.gumroad.com/l/cjxqmp) |
 | Prompt Diff Structured Output Gate | [`rxlee123/prompt-diff-action@v1`](https://github.com/rxlee123/prompt-diff-action) | [Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg) |
+| Agent Trace Loop & Latency Gate | [`rxlee123/agent-trace-action@v1`](https://github.com/rxlee123/agent-trace-action) | [Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg) |
 
 **[Get the Complete 5-in-1 Suite Bundle · $39](https://rxlee3.gumroad.com/l/qklfjg)**
 
