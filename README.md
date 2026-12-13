@@ -25,7 +25,10 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 
 ## Free Interactive Browser Tools
 
-Run in your browser with sample data loaded. No sign-up, no uploads.
+[Try all five tools in your browser](https://rxlee123.github.io/tools/) with sample data loaded. No sign-up, no uploads.
+
+- [Agent & Prompt Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html): compare pass rates, latency and tokens by case ID and export a Markdown regression report.
+- [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html): profile overlapping LLM, tool and retrieval calls from JSON or OpenTelemetry and estimate token costs.
 
 - [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
