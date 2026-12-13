@@ -30,7 +30,7 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 
 ## Free Interactive Browser Tools
 
-[Try all six tools in your browser](https://rxlee123.github.io/tools/) with sample data loaded. No sign-up, no uploads.
+[Try all seven tools in your browser](https://rxlee123.github.io/tools/) with sample data loaded. No sign-up, no uploads.
 
 - [Agent & Prompt Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html): compare pass rates, latency and tokens by case ID and export a Markdown regression report.
 - [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html): profile overlapping LLM, tool and retrieval calls from JSON or OpenTelemetry and estimate token costs.
@@ -38,6 +38,7 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 - [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
 - [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
+- [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html): diff base vs candidate prompts and JSON schemas, flag dropped {{variables}} and breaking schema changes, validate a sample output.
 
 ## Latest open-source tools
 
@@ -46,6 +47,7 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 - [Interactive tools](https://rxlee123.github.io/tools/) · [Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg).
 
 - [MCP Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
+- [prompt-diff-core](https://github.com/rxlee123/prompt-diff-core) — MIT prompt and JSON schema diff library with a CI gate.
 
 ## Free MIT GitHub Actions (CI Gates)
 
