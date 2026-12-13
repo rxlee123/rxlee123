@@ -7,7 +7,7 @@
 
 ## Official MCP Registry + GHCR servers
 
-All eight servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
+All ten servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
 
 - **[io.github.rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.0`
 - **[io.github.rxlee123/mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server)** — `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0`
@@ -18,6 +18,8 @@ All eight servers are listed in the [Official MCP Registry](https://registry.mod
 - **[io.github.rxlee123/prompt-diff-mcp-server](https://github.com/rxlee123/prompt-diff-mcp-server)** — `ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0` (prompt diffs, schema compatibility, structured-output validation, guardrail audits); try the [Prompt Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html) or the MIT [prompt-diff-core](https://github.com/rxlee123/prompt-diff-core). Prompt Diff is not part of the [$39 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg) — it ships as the separate MIT `prompt-diff-action`.
 
 - **[io.github.rxlee123/agent-trace-mcp-server](https://github.com/rxlee123/agent-trace-mcp-server)** — `ghcr.io/rxlee123/agent-trace-mcp-server:1.0.0`; try the [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html), MIT [agent-trace-core](https://github.com/rxlee123/agent-trace-core) and [agent-trace-action](https://github.com/rxlee123/agent-trace-action). AgentTrace is not inside the [$39 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg).
+- **[io.github.rxlee123/mcp-server-starter-core](https://github.com/rxlee123/mcp-server-starter-core)** — `ghcr.io/rxlee123/mcp-server-starter-core:1.0.0` (zero-dependency Python MCP server to fork as your own tool base); pair it with the [MCP Server Production Starter Kit · $19](https://rxlee3.gumroad.com/l/cjxqmp) or the [$39 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg).
+- **[io.github.rxlee123/agent-eval-mcp-server](https://github.com/rxlee123/agent-eval-mcp-server)** — `ghcr.io/rxlee123/agent-eval-mcp-server:1.0.0` (offline golden evaluations and regression checks); compare runs in the [Agent Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html), use the MIT [agent-eval-core](https://github.com/rxlee123/agent-eval-core), or get the [AgentEval Kit · $19](https://rxlee3.gumroad.com/l/zslfej) and the [$39 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg).
 
 Use these Docker commands in a terminal or configure them in `.mcp.json`, Claude Desktop, or Cursor (`command: "docker"`, `args: ["run", "-i", "--rm", "ghcr.io/rxlee123/<server>:1.0.0"]`). Upgrade to [MCP Guard Pro · $15](https://rxlee3.gumroad.com/l/qbytca), the [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) or the [5-in-1 Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg); other individual Pro Kits are $19. Try the same retrieval metrics in the [free RAG eval sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html).
 
@@ -34,7 +36,7 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 | [rag-eval-core](https://github.com/rxlee123/rag-eval-core) | Measures Recall@k and MRR@k on recorded search results. | [RAG & Chunking Eval · $19](https://rxlee3.gumroad.com/l/svysul) |
 | **Complete 5-in-1 Suite Bundle** | All five Pro kits in one download. Save $52 compared with buying separately. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
 
-The [homepage server section](https://rxlee123.github.io/#servers) includes Docker commands and the eight-server `.mcp.json` snippet, alongside the [$15 MCP Guard](https://rxlee3.gumroad.com/l/qbytca), [$19 RAG Eval](https://rxlee3.gumroad.com/l/svysul), and [$39 Complete 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg). See `#services` for fixed-scope RannyX Studio work and the [MCP Migration Diff tool](https://rxlee123.github.io/tools/mcp-migration-diff.html).
+The [homepage server section](https://rxlee123.github.io/#servers) includes Docker commands and the ten-server `.mcp.json` snippet, alongside the [$15 MCP Guard](https://rxlee3.gumroad.com/l/qbytca), [$19 RAG Eval](https://rxlee3.gumroad.com/l/svysul), and [$39 Complete 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg). See `#services` for fixed-scope RannyX Studio work and the [MCP Migration Diff tool](https://rxlee123.github.io/tools/mcp-migration-diff.html).
 
 ## Engineering Guides
 
@@ -52,7 +54,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 
 - [Agent & Prompt Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html): compare pass rates, latency and tokens by case ID and export a Markdown regression report.
 - [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html): profile overlapping LLM, tool and retrieval calls from JSON or OpenTelemetry and estimate token costs.
-- [Agent CI Workflow Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html): generate CI workflow and `.mcp.json` for all eight live registry servers.
+- [Agent CI Workflow Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html): generate CI workflow and `.mcp.json` for all ten live registry servers.
 - [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
 - [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
