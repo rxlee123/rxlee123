@@ -7,11 +7,13 @@
 
 ## Official MCP Registry + GHCR servers
 
-All three servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
+All five servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
 
 - **[io.github.rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.0`
 - **[io.github.rxlee123/mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server)** — `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0`
 - **[io.github.rxlee123/rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server)** — `ghcr.io/rxlee123/rag-eval-mcp-server:1.0.0` (retrieval metrics, chunk audits, groundedness scoring, run diffs)
+- **[io.github.rxlee123/mcp-migration-report](https://github.com/rxlee123/mcp-migration-report)** — `ghcr.io/rxlee123/mcp-migration-report:1.0.1`
+- **[io.github.rxlee123/repomemguard](https://github.com/rxlee123/repomemguard)** — `ghcr.io/rxlee123/repomemguard:1.0.0`
 
 Use these Docker commands in a terminal or configure them in `.mcp.json`, Claude Desktop, or Cursor (`command: "docker"`, `args: ["run", "-i", "--rm", "ghcr.io/rxlee123/<server>:1.0.0"]`). Upgrade to [MCP Guard Pro · $15](https://rxlee3.gumroad.com/l/qbytca), the [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) or the [5-in-1 Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg); other individual Pro Kits are $19. Try the same retrieval metrics in the [free RAG eval sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html).
 
@@ -27,6 +29,8 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 | [llm-cost-core](https://github.com/rxlee123/llm-cost-core) | Estimates token spend from JSONL usage logs. | [LLM Cost & Retry-Storm Profiler · $19](https://rxlee3.gumroad.com/l/qnrdk) |
 | [rag-eval-core](https://github.com/rxlee123/rag-eval-core) | Measures Recall@k and MRR@k on recorded search results. | [RAG & Chunking Eval · $19](https://rxlee3.gumroad.com/l/svysul) |
 | **Complete 5-in-1 Suite Bundle** | All five Pro kits in one download. Save $52 compared with buying separately. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
+
+The [homepage server section](https://rxlee123.github.io/#servers) includes Docker commands and the five-server `.mcp.json` snippet, alongside the [$15 MCP Guard](https://rxlee3.gumroad.com/l/qbytca), [$19 RAG Eval](https://rxlee3.gumroad.com/l/svysul), and [$39 Complete 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg). See `#services` for fixed-scope RannyX Studio work and the [MCP Migration Diff tool](https://rxlee123.github.io/tools/mcp-migration-diff.html).
 
 ## Engineering Guides
 
