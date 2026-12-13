@@ -96,6 +96,10 @@ Open a workflow example to see the required files and configure thresholds.
 
 ## Data & research monitors
 
+- [SEC EDGAR Monitor](https://github.com/rxlee123/sec-edgar-monitor) — monitor SEC filings.
+- [arXiv Research Monitor](https://github.com/rxlee123/arxiv-research-monitor) — monitor arXiv research.
+- [US Treasury Monitor](https://github.com/rxlee123/us-treasury-monitor) — monitor Treasury data.
+
 | Project | Tracks | License |
 | --- | --- | --- |
 | [public-grants-opportunity-monitor](https://github.com/rxlee123/public-grants-opportunity-monitor) | Grants.gov funding opportunities and deadlines | Unspecified |
