@@ -7,7 +7,7 @@
 
 ## Official MCP Registry + GHCR servers
 
-All six servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
+All seven servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
 
 - **[io.github.rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.0`
 - **[io.github.rxlee123/mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server)** — `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0`
@@ -15,6 +15,7 @@ All six servers are listed in the [Official MCP Registry](https://registry.model
 - **[io.github.rxlee123/mcp-migration-report](https://github.com/rxlee123/mcp-migration-report)** — `ghcr.io/rxlee123/mcp-migration-report:1.0.1`
 - **[io.github.rxlee123/repomemguard](https://github.com/rxlee123/repomemguard)** — `ghcr.io/rxlee123/repomemguard:1.0.0`
 - **[io.github.rxlee123/llm-cost-mcp-server](https://github.com/rxlee123/llm-cost-mcp-server)** — `ghcr.io/rxlee123/llm-cost-mcp-server:1.0.0`; try the [LLM Cost Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html), [LLM Cost Kit · $19](https://rxlee3.gumroad.com/l/qnrdk) or [5-in-1 Suite · $39](https://rxlee3.gumroad.com/l/qklfjg).
+- **[io.github.rxlee123/prompt-diff-mcp-server](https://github.com/rxlee123/prompt-diff-mcp-server)** — `ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0` (prompt diffs, schema compatibility, structured-output validation, guardrail audits); try the [Prompt Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html) or the MIT [prompt-diff-core](https://github.com/rxlee123/prompt-diff-core). Prompt Diff is not part of the [$39 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg) — it ships as the separate MIT `prompt-diff-action`.
 
 Use these Docker commands in a terminal or configure them in `.mcp.json`, Claude Desktop, or Cursor (`command: "docker"`, `args: ["run", "-i", "--rm", "ghcr.io/rxlee123/<server>:1.0.0"]`). Upgrade to [MCP Guard Pro · $15](https://rxlee3.gumroad.com/l/qbytca), the [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) or the [5-in-1 Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg); other individual Pro Kits are $19. Try the same retrieval metrics in the [free RAG eval sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html).
 
@@ -31,7 +32,7 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 | [rag-eval-core](https://github.com/rxlee123/rag-eval-core) | Measures Recall@k and MRR@k on recorded search results. | [RAG & Chunking Eval · $19](https://rxlee3.gumroad.com/l/svysul) |
 | **Complete 5-in-1 Suite Bundle** | All five Pro kits in one download. Save $52 compared with buying separately. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
 
-The [homepage server section](https://rxlee123.github.io/#servers) includes Docker commands and the six-server `.mcp.json` snippet, alongside the [$15 MCP Guard](https://rxlee3.gumroad.com/l/qbytca), [$19 RAG Eval](https://rxlee3.gumroad.com/l/svysul), and [$39 Complete 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg). See `#services` for fixed-scope RannyX Studio work and the [MCP Migration Diff tool](https://rxlee123.github.io/tools/mcp-migration-diff.html).
+The [homepage server section](https://rxlee123.github.io/#servers) includes Docker commands and the seven-server `.mcp.json` snippet, alongside the [$15 MCP Guard](https://rxlee3.gumroad.com/l/qbytca), [$19 RAG Eval](https://rxlee3.gumroad.com/l/svysul), and [$39 Complete 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg). See `#services` for fixed-scope RannyX Studio work and the [MCP Migration Diff tool](https://rxlee123.github.io/tools/mcp-migration-diff.html).
 
 ## Engineering Guides
 
@@ -53,6 +54,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
 - [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
+- [MCP Breaking-Change & Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
 - [Agent CI Workflow Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html): pick Python 3.11-3.13, trigger branches, CI gates and MCP Registry servers, then copy or download a valid `agent-ci.yml` and `.mcp.json`.
 - [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html): diff base vs candidate prompts and JSON schemas, flag dropped {{variables}} and breaking schema changes, validate a sample output.
 
@@ -62,7 +64,6 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [VS Code MCP Manifest Guard](https://github.com/rxlee123/vscode-mcp-manifest-guard) — local manifest validation extension.
 - [Interactive tools](https://rxlee123.github.io/tools/) · [Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg).
 
-- [MCP Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
 - [prompt-diff-core](https://github.com/rxlee123/prompt-diff-core) — MIT prompt and JSON schema diff library with a CI gate.
 
 ## Free MIT GitHub Actions (CI Gates)
