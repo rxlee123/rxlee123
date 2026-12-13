@@ -7,12 +7,13 @@
 
 ## Official MCP Registry + GHCR servers
 
-Both servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run either with `docker run -i --rm`:
+All three servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run any of them with `docker run -i --rm`:
 
 - **[io.github.rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.0`
 - **[io.github.rxlee123/mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server)** — `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0`
+- **[io.github.rxlee123/rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server)** — `ghcr.io/rxlee123/rag-eval-mcp-server:1.0.0` (retrieval metrics, chunk audits, groundedness scoring, run diffs)
 
-Use these Docker commands in a terminal or configure them in `.mcp.json`, Claude Desktop, or Cursor (`command: "docker"`, `args: ["run", "-i", "--rm", "ghcr.io/rxlee123/<server>:1.0.0"]`). Upgrade to [MCP Guard Pro · $15](https://rxlee3.gumroad.com/l/qbytca) or the [5-in-1 Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg); other individual Pro Kits are $19.
+Use these Docker commands in a terminal or configure them in `.mcp.json`, Claude Desktop, or Cursor (`command: "docker"`, `args: ["run", "-i", "--rm", "ghcr.io/rxlee123/<server>:1.0.0"]`). Upgrade to [MCP Guard Pro · $15](https://rxlee3.gumroad.com/l/qbytca), the [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) or the [5-in-1 Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg); other individual Pro Kits are $19. Try the same retrieval metrics in the [free RAG eval sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html).
 
 ## RannyX AI Agent & MCP Engineering Suite
 
@@ -83,6 +84,10 @@ Open a workflow example to see the required files and configure thresholds.
 | [openfda-recall-monitor](https://github.com/rxlee123/openfda-recall-monitor) | FDA food, drug and device recalls | MIT |
 | [openalex-research-monitor](https://github.com/rxlee123/openalex-research-monitor) | OpenAlex papers, citations and funding | MIT |
 | [pypi-npm-package-monitor](https://github.com/rxlee123/pypi-npm-package-monitor) | Python and npm packages | MIT |
+
+## Fixed-scope studio services
+
+The RannyX Engineering Studio takes a small number of fixed-scope MCP and agent-eval engagements, delivered asynchronously over GitHub or email: MCP Server Audit & Security Hardening, Agent CI & Eval Setup, and MCP Schema Migration Audit. Async intake only, transparent AI-assisted delivery, written quote before work starts. See the [scope and intake details](https://rxlee123.github.io/#services), or self-serve immediately with the [MCP Guard Starter · $15](https://rxlee3.gumroad.com/l/qbytca) / [5-in-1 Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg).
 
 ## Hackathon & tooling projects (MIT)
 
