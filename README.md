@@ -13,6 +13,12 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 | [rag-eval-core](https://github.com/rxlee123/rag-eval-core) | Measures Recall@k and MRR@k on recorded search results. | [RAG & Chunking Eval · $19](https://rxlee3.gumroad.com/l/svysul) |
 | **Complete 5-in-1 Suite Bundle** | All five Pro kits in one download. Save $52 compared with buying separately. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
 
+## Engineering Guides
+
+- [Test an MCP read policy and response masking](https://github.com/rxlee123/mcp-guard-core/blob/main/docs/guides/mcp-guard-adversarial-testing.md)
+- [Catch a missing retry with an ordered tool trace](https://github.com/rxlee123/agent-eval-core/blob/main/docs/guides/agent-eval-ci-regression-gates.md)
+- [Catch a retry storm that passes a dollar budget](https://github.com/rxlee123/llm-cost-core/blob/main/docs/guides/llm-cost-retry-storm-ci-gates.md)
+
 ## Free MIT GitHub Actions (CI Gates)
 
 Open a workflow example to see the required files and configure thresholds.
