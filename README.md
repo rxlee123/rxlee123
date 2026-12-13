@@ -5,6 +5,15 @@
 - **[Use this template](https://github.com/rxlee123/ai-agent-ci-template/generate)** — [ai-agent-ci-template](https://github.com/rxlee123/ai-agent-ci-template) runs Python tests, MCP checks, LLM budgets, retrieval quality gates and structured prompt comparisons on pull requests. Try `make check` with recorded samples and no model keys.
 - **[agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — run four local checks from Claude Desktop or Cursor: agent regressions, token costs, retrieval scores and MCP manifests. [Copy the client config](https://rxlee123.github.io/#start).
 
+## Official MCP Registry + GHCR servers
+
+Both servers are listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/) and shipped as public OCI images. Run either with `docker run -i --rm`:
+
+- **[io.github.rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — `ghcr.io/rxlee123/agent-ci-mcp-server:1.0.0`
+- **[io.github.rxlee123/mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server)** — `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.0`
+
+Use these Docker commands in a terminal or configure them in `.mcp.json`, Claude Desktop, or Cursor (`command: "docker"`, `args: ["run", "-i", "--rm", "ghcr.io/rxlee123/<server>:1.0.0"]`). Upgrade to [MCP Guard Pro · $15](https://rxlee3.gumroad.com/l/qbytca) or the [5-in-1 Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg); other individual Pro Kits are $19.
+
 ## RannyX AI Agent & MCP Engineering Suite
 
 All five Python tools run locally under MIT. [Compare the free cores and optional Pro kits](https://rxlee123.github.io/). Prices are one-time purchases on Gumroad.
