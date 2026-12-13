@@ -30,6 +30,7 @@ Open a workflow example to see the required files and configure thresholds.
 | AgentEval CI Regression Gate | [`rxlee123/agent-eval-action@v1`](https://github.com/rxlee123/agent-eval-action) | [AgentEval Pro Kit · $19](https://rxlee3.gumroad.com/l/zslfej) |
 | LLM Token Budget & Retry-Storm Gate | [`rxlee123/llm-cost-gate-action@v1`](https://github.com/rxlee123/llm-cost-gate-action) | [LLM Cost Pro Kit · $19](https://rxlee3.gumroad.com/l/qnrdk) |
 | RAG Recall/MRR/nDCG CI Gate | [`rxlee123/rag-eval-action@v1`](https://github.com/rxlee123/rag-eval-action) | [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) |
+| MCP Contract Lint | [`rxlee123/mcp-contract-lint-action@v1`](https://github.com/rxlee123/mcp-contract-lint-action) | [MCP Server Production Starter · $19](https://rxlee3.gumroad.com/l/cjxqmp) |
 
 **[Get the Complete 5-in-1 Suite Bundle · $39](https://rxlee3.gumroad.com/l/qklfjg)**
 
