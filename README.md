@@ -20,6 +20,8 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 - [Catch a retry storm that passes a dollar budget](https://github.com/rxlee123/llm-cost-core/blob/main/docs/guides/llm-cost-retry-storm-ci-gates.md) · [Gist](https://gist.github.com/rxlee123/cacb2466c7ff126f2214d3a2936a5926)
 - [Catch a chunking regression that Recall@3 and MRR miss](https://github.com/rxlee123/rag-eval-core/blob/main/docs/guides/rag-chunking-eval-ci-gates.md) · [Gist](https://gist.github.com/rxlee123/ef1b7b21bccb4a49c3aac871a2c43433)
 - [Check the same MCP tool contract over stdio and HTTP POST](https://github.com/rxlee123/mcp-server-starter-core/blob/main/docs/guides/mcp-server-production-contracts.md) · [Gist](https://gist.github.com/rxlee123/544489eedc1ab6bcd2bac57947056627)
+- [Find the slow step in a multi-step agent tool loop](https://github.com/rxlee123/agent-trace-core/blob/main/docs/guides/agent-trace-flamegraph-debugging.md) · [Gist](https://gist.github.com/rxlee123/19b337175333c36934224767084049de)
+- [Catch structured-output regressions across prompt versions in CI](https://github.com/rxlee123/prompt-diff-core/blob/main/docs/guides/prompt-diff-structured-output-ci.md) · [Gist](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
 
 ## Free MIT GitHub Actions (CI Gates)
 
@@ -31,6 +33,7 @@ Open a workflow example to see the required files and configure thresholds.
 | LLM Token Budget & Retry-Storm Gate | [`rxlee123/llm-cost-gate-action@v1`](https://github.com/rxlee123/llm-cost-gate-action) | [LLM Cost Pro Kit · $19](https://rxlee3.gumroad.com/l/qnrdk) |
 | RAG Recall/MRR/nDCG CI Gate | [`rxlee123/rag-eval-action@v1`](https://github.com/rxlee123/rag-eval-action) | [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) |
 | MCP Contract Lint | [`rxlee123/mcp-contract-lint-action@v1`](https://github.com/rxlee123/mcp-contract-lint-action) | [MCP Server Production Starter · $19](https://rxlee3.gumroad.com/l/cjxqmp) |
+| Prompt Diff Structured Output Gate | [`rxlee123/prompt-diff-action@v1`](https://github.com/rxlee123/prompt-diff-action) | [Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg) |
 
 **[Get the Complete 5-in-1 Suite Bundle · $39](https://rxlee3.gumroad.com/l/qklfjg)**
 
