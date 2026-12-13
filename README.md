@@ -1,5 +1,10 @@
 # RannyX
 
+## Start with agent CI
+
+- **[Use this template](https://github.com/rxlee123/ai-agent-ci-template/generate)** — [ai-agent-ci-template](https://github.com/rxlee123/ai-agent-ci-template) runs Python tests, MCP checks, LLM budgets, retrieval quality gates and structured prompt comparisons on pull requests. Try `make check` with recorded samples and no model keys.
+- **[agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server)** — run four local checks from Claude Desktop or Cursor: agent regressions, token costs, retrieval scores and MCP manifests. [Copy the client config](https://rxlee123.github.io/#start).
+
 ## RannyX AI Agent & MCP Engineering Suite
 
 All five Python tools run locally under MIT. [Compare the free cores and optional Pro kits](https://rxlee123.github.io/). Prices are one-time purchases on Gumroad.
