@@ -13,7 +13,7 @@ All ten servers are listed in the [Official MCP Registry](https://registry.model
 - **[io.github.rxlee123/mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server)** — `ghcr.io/rxlee123/mcp-guard-mcp-server:1.0.1`
 - **[io.github.rxlee123/rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server)** — `ghcr.io/rxlee123/rag-eval-mcp-server:1.0.2` (retrieval metrics, chunk audits, groundedness scoring, run diffs)
 - **[io.github.rxlee123/mcp-migration-report](https://github.com/rxlee123/mcp-migration-report)** — `ghcr.io/rxlee123/mcp-migration-report:1.0.4`
-- **[io.github.rxlee123/repomemguard](https://github.com/rxlee123/repomemguard)** — `ghcr.io/rxlee123/repomemguard:1.0.2`
+- **[io.github.rxlee123/repomemguard](https://github.com/rxlee123/repomemguard)** — `ghcr.io/rxlee123/repomemguard:1.0.3`
 - **[io.github.rxlee123/llm-cost-mcp-server](https://github.com/rxlee123/llm-cost-mcp-server)** — `ghcr.io/rxlee123/llm-cost-mcp-server:1.0.2`; try the [LLM Cost Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html), [LLM Cost Kit · $19](https://rxlee3.gumroad.com/l/qnrdk) or [5-in-1 Suite · $39](https://rxlee3.gumroad.com/l/qklfjg).
 - **[io.github.rxlee123/prompt-diff-mcp-server](https://github.com/rxlee123/prompt-diff-mcp-server)** — `ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.1` (prompt diffs, schema compatibility, structured-output validation, guardrail audits); try the [Prompt Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html) or the MIT [prompt-diff-core](https://github.com/rxlee123/prompt-diff-core). Prompt Diff is not part of the [$39 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg) — it ships as the separate MIT `prompt-diff-action`.
 
