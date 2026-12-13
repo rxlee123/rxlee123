@@ -1,13 +1,17 @@
 # RannyX
 
-## Open-core AI & MCP engineering kits
+## RannyX AI Agent & MCP Engineering Suite
 
-Both Python tools run locally. The cores are MIT licensed. The Pro kits are optional purchases on Gumroad.
+All five Python tools run locally under MIT. [Compare the free cores and optional Pro kits](https://rxlee123.github.io/). Prices are one-time purchases on Gumroad.
 
 | MIT core | What it checks | Pro kit (USD) |
 | --- | --- | --- |
 | [mcp-guard-core](https://github.com/rxlee123/mcp-guard-core) | Checks tool names and read paths against a local policy before dispatch. | [MCP Guard & Eval · $15](https://rxlee3.gumroad.com/l/qbytca) |
 | [agent-eval-core](https://github.com/rxlee123/agent-eval-core) | Compares recorded tool calls with an expected sequence and reports mismatches as JSON for CI. | [AgentEval CI · $19](https://rxlee3.gumroad.com/l/zslfej) |
+| [mcp-server-starter-core](https://github.com/rxlee123/mcp-server-starter-core) | Runs a local MCP server and checks five protocol expectations over stdio. | [MCP Server Production Starter · $19](https://rxlee3.gumroad.com/l/cjxqmp) |
+| [llm-cost-core](https://github.com/rxlee123/llm-cost-core) | Estimates token spend from JSONL usage logs. | [LLM Cost & Retry-Storm Profiler · $19](https://rxlee3.gumroad.com/l/qnrdk) |
+| [rag-eval-core](https://github.com/rxlee123/rag-eval-core) | Measures Recall@k and MRR@k on recorded search results. | [RAG & Chunking Eval · $19](https://rxlee3.gumroad.com/l/svysul) |
+| **Complete 5-in-1 Suite Bundle** | All five Pro kits in one download. Save $52 compared with buying separately. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
 
 ## Data & research monitors
 
