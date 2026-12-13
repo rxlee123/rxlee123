@@ -63,6 +63,10 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [MCP Breaking-Change & Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
 - [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html): diff base vs candidate prompts and JSON schemas, flag dropped {{variables}} and breaking schema changes, validate a sample output.
 
+## AgentGuard — Sentry Agent Tracing Demo
+
+Explore the [live AgentGuard demo](https://rxlee123.github.io/agentguard-sentry-trace/) and its [source repository](https://github.com/rxlee123/agentguard-sentry-trace). Browse our [10/10 live Glama directory listings](https://glama.ai/mcp/servers?query=rxlee123) or read [Gist #15: `mcp_security_audit.py`](https://gist.github.com/rxlee123/e5c9d77b58f7a62892fae62d1cdba23b).
+
 ## Latest open-source tools
 
 - [mcp-migration-report](https://github.com/rxlee123/mcp-migration-report) — offline MCP breaking-change CLI.
