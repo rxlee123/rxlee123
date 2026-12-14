@@ -77,6 +77,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [MCP Manifest Validator](https://rxlee123.github.io/tools/mcp-manifest-validator.html): validate an MCP manifest interactively in your browser.
 - [MCP Breaking-Change & Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
 - [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html): diff base vs candidate prompts and JSON schemas, flag dropped {{variables}} and breaking schema changes, validate a sample output.
+- [Structured Output Schema Checker](https://rxlee123.github.io/tools/structured-output-schema-checker.html): check OpenAI, Anthropic and MCP schema compatibility in the browser or run [`json_schema_compat_lint.py`](https://gist.github.com/rxlee123/b2b9a0dd19c0bb231c006f6e4efb915e) locally.
 - [LLM Prompt Diff & Regression Checker](https://rxlee123.github.io/tools/prompt-diff-checker.html): compare prompts offline for free and copy a Markdown PR summary.
 
 ## Recent shipped builds — verified proof metrics
