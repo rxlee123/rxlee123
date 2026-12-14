@@ -156,9 +156,13 @@ Context tools: [Gist #24 — rag_chunk_audit.py](https://gist.github.com/rxlee12
 
 Estimate vector storage and embedding costs with [Gist #29 — rag_vector_cost_calc.py](https://gist.github.com/rxlee123/7abc44ce4a52ed87ae1f016e9a4d05f7).
 
+Compare scenarios in your browser with [Tool #24 — RAG Embedding & Index Cost Calculator](https://rxlee123.github.io/tools/rag-embedding-index-cost-calculator.html).
+
 Tool #21: [AI Agent SLO & Error-Budget Calculator](https://rxlee123.github.io/tools/agent-slo-error-budget.html) — estimate how many failed runs your reliability target allows.
 
 Use [agent_slo_burn_rate.py](https://gist.github.com/rxlee123/6ae0f78da9bf10afd88d95822bcaa450) to check how quickly an agent is consuming its SLO error budget.
+
+Check local tool descriptions with [Gist #30 — prompt injection and MCP tool poisoning smoke test](https://gist.github.com/rxlee123/c5d8839dae4f93d50e09e2a28606ee0e).
 
 Estimate MCP worker demand and retry amplification with [mcp_concurrency_audit.py](https://gist.github.com/rxlee123/141a40d74fc64af9a9d3bf39735cdded).
 Explore the same trade-offs in your browser with the [MCP Concurrency & Timeout Planner](https://rxlee123.github.io/tools/mcp-latency-concurrency-planner.html).
