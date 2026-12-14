@@ -157,4 +157,6 @@ Tool #21: [AI Agent SLO & Error-Budget Calculator](https://rxlee123.github.io/to
 
 Use [agent_slo_burn_rate.py](https://gist.github.com/rxlee123/6ae0f78da9bf10afd88d95822bcaa450) to check how quickly an agent is consuming its SLO error budget.
 
+Estimate MCP worker demand and retry amplification with [mcp_concurrency_audit.py](https://gist.github.com/rxlee123/141a40d74fc64af9a9d3bf39735cdded).
+
 Tool #20: [LLM Context-Window Packer](https://rxlee123.github.io/tools/llm-context-window-packer.html) — fit prompts, RAG context, and tool output to a model budget.
