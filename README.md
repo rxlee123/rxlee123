@@ -154,6 +154,8 @@ The RannyX Engineering Studio takes a small number of fixed-scope MCP and agent-
 
 Context tools: [Gist #24 — rag_chunk_audit.py](https://gist.github.com/rxlee123/2aab5d272cfcfad0874947cb269df134) · [Gist #25 — llm_context_pack_audit.py](https://gist.github.com/rxlee123/4a3962216671001a1d60c12f3ebbd478).
 
+Estimate vector storage and embedding costs with [Gist #29 — rag_vector_cost_calc.py](https://gist.github.com/rxlee123/7abc44ce4a52ed87ae1f016e9a4d05f7).
+
 Tool #21: [AI Agent SLO & Error-Budget Calculator](https://rxlee123.github.io/tools/agent-slo-error-budget.html) — estimate how many failed runs your reliability target allows.
 
 Use [agent_slo_burn_rate.py](https://gist.github.com/rxlee123/6ae0f78da9bf10afd88d95822bcaa450) to check how quickly an agent is consuming its SLO error budget.
