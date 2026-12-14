@@ -149,3 +149,6 @@ The RannyX Engineering Studio takes a small number of fixed-scope MCP and agent-
 - [qnx8-build-matrix](https://github.com/rxlee123/qnx8-build-matrix) compares QNX 8 builds across targets.
 - [handoffguard-forge-mcp](https://github.com/rxlee123/handoffguard-forge-mcp) checks Jira issues for handoff and release readiness.
 - [repomemguard](https://github.com/rxlee123/repomemguard) stores engineering notes across sessions through an MCP server and CLI.
+
+
+Context tools: [Gist #24 — rag_chunk_audit.py](https://gist.github.com/rxlee123/2aab5d272cfcfad0874947cb269df134) · [Gist #25 — llm_context_pack_audit.py](https://gist.github.com/rxlee123/4a3962216671001a1d60c12f3ebbd478).
