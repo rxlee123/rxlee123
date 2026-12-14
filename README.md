@@ -108,6 +108,13 @@ Open a workflow example to see the required files and configure thresholds.
 
 [Complete 5-in-1 Suite · $39](https://rxlee3.gumroad.com/l/qklfjg) · [7-in-1 All-Access Suite with AgentTrace and PromptDiff · $49](https://rxlee3.gumroad.com/l/memccg)
 
+## Live Apify Store Data Monitors ($0.003/event)
+
+Run a monitor from the [RannyX Apify Store](https://apify.com/rannyx):
+
+- [Grants.gov opportunities](https://apify.com/rannyx/public-grants-opportunity-monitor) · [ClinicalTrials.gov study updates](https://apify.com/rannyx/clinicaltrials-monitor) · [Federal Register notices](https://apify.com/rannyx/us-federal-register-monitor)
+- [FDA recalls](https://apify.com/rannyx/openfda-recall-monitor) · [OpenAlex research papers](https://apify.com/rannyx/openalex-research-monitor)
+
 ## Data & research monitors
 
 - [SEC EDGAR Monitor](https://github.com/rxlee123/sec-edgar-monitor) — monitor SEC filings.
