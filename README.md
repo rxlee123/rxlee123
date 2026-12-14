@@ -43,6 +43,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 
 ## Engineering Guides
 
+- Plan a nightly suite and a smaller pull-request check with the [AI Agent Eval Sample-Size & CI Cost Planner](https://rxlee123.github.io/tools/agent-eval-suite-planner.html). It runs in your browser.
 - Estimate sample size, CI cost and parallel runtime with [Gist #23: `agent_eval_power_calc.py`](https://gist.github.com/rxlee123/4bc55aa1eb02680cf772154713ea29e0) (Python 3.10+, standard library only).
 
 - [Test an MCP read policy and response masking](https://github.com/rxlee123/mcp-guard-core/blob/main/docs/guides/mcp-guard-adversarial-testing.md) · [Gist](https://gist.github.com/rxlee123/83c741e1ec8a609e9831c68a030f5f8c)
