@@ -43,6 +43,8 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 
 ## Engineering Guides
 
+- Estimate sample size, CI cost and parallel runtime with [Gist #23: `agent_eval_power_calc.py`](https://gist.github.com/rxlee123/4bc55aa1eb02680cf772154713ea29e0) (Python 3.10+, standard library only).
+
 - [Test an MCP read policy and response masking](https://github.com/rxlee123/mcp-guard-core/blob/main/docs/guides/mcp-guard-adversarial-testing.md) · [Gist](https://gist.github.com/rxlee123/83c741e1ec8a609e9831c68a030f5f8c)
 - [Catch a missing retry with an ordered tool trace](https://github.com/rxlee123/agent-eval-core/blob/main/docs/guides/agent-eval-ci-regression-gates.md) · [Gist](https://gist.github.com/rxlee123/81c4d2f3183ae8e303b00d1e8dd15867)
 - [Catch a retry storm that passes a dollar budget](https://github.com/rxlee123/llm-cost-core/blob/main/docs/guides/llm-cost-retry-storm-ci-gates.md) · [Gist](https://gist.github.com/rxlee123/cacb2466c7ff126f2214d3a2936a5926)
@@ -69,6 +71,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [MCP JSON-RPC Debugger](https://rxlee123.github.io/tools/mcp-jsonrpc-debugger.html): spot unmatched IDs and malformed errors in stdio traces. [Offline Python linter](https://gist.github.com/rxlee123/b56d9a56025f1196ecb3f33c78b92141).
 - [MCP Tool Description Quality (TDQS) Scorer](https://rxlee123.github.io/tools/mcp-tdqs-scorer.html): find vague descriptions and missing examples in `tools/list` JSON. [Offline Python CLI](https://gist.github.com/rxlee123/2a8983b7045db001c60e654a8358eb1c).
 - [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
+- [MCP Server Security & Threat-Model Readiness Auditor](https://rxlee123.github.io/tools/mcp-security-auditor.html): review server controls before deployment.
 - [MCP Guard Policy Simulator](https://rxlee123.github.io/tools/mcp-guard-policy-simulator.html): try an MCP tool call against a local policy.
 - [MCP Manifest Validator](https://rxlee123.github.io/tools/mcp-manifest-validator.html): validate an MCP manifest interactively in your browser.
 - [MCP Breaking-Change & Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
