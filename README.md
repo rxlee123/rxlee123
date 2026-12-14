@@ -60,6 +60,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
 - [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
+- [MCP Manifest Validator](https://rxlee123.github.io/tools/mcp-manifest-validator.html): validate an MCP manifest interactively in your browser.
 - [MCP Breaking-Change & Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
 - [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html): diff base vs candidate prompts and JSON schemas, flag dropped {{variables}} and breaking schema changes, validate a sample output.
 
