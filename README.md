@@ -52,7 +52,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 
 ## Free Interactive Browser Tools
 
-[Try all eight tools in your browser](https://rxlee123.github.io/tools/) with sample data loaded. No sign-up, no uploads.
+[Try all tools in your browser](https://rxlee123.github.io/tools/) with sample data loaded. No sign-up, no uploads.
 
 - [Agent & Prompt Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html): compare pass rates, latency and tokens by case ID and export a Markdown regression report.
 - [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html): profile overlapping LLM, tool and retrieval calls from JSON or OpenTelemetry and estimate token costs.
@@ -63,6 +63,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [MCP Manifest Validator](https://rxlee123.github.io/tools/mcp-manifest-validator.html): validate an MCP manifest interactively in your browser.
 - [MCP Breaking-Change & Migration Diff](https://rxlee123.github.io/tools/mcp-migration-diff.html): compare tools/list versions and export an upgrade checklist.
 - [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html): diff base vs candidate prompts and JSON schemas, flag dropped {{variables}} and breaking schema changes, validate a sample output.
+- [LLM Prompt Diff & Regression Checker](https://rxlee123.github.io/tools/prompt-diff-checker.html): compare prompts offline for free and copy a Markdown PR summary.
 
 ## Recent shipped builds — verified proof metrics
 
