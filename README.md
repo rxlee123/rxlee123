@@ -77,6 +77,10 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 
 Explore the [live AgentGuard demo](https://rxlee123.github.io/agentguard-sentry-trace/) and its [source repository](https://github.com/rxlee123/agentguard-sentry-trace). Browse our [10/10 live Glama directory listings](https://glama.ai/mcp/servers?query=rxlee123) or read [Gist #15: `mcp_security_audit.py`](https://gist.github.com/rxlee123/e5c9d77b58f7a62892fae62d1cdba23b).
 
+## LLM retry-storm tools
+
+- [Retry-Storm Simulator](https://rxlee123.github.io/tools/llm-retry-storm-simulator.html) · [Stdlib audit CLI gist](https://gist.github.com/rxlee123/78c0ff33c2f18c1aa8094c0d263766ac)
+
 ## Latest open-source tools
 
 - [mcp-migration-report](https://github.com/rxlee123/mcp-migration-report) — offline MCP breaking-change CLI.
