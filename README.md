@@ -60,6 +60,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
 - [RAG Chunking & Context-Window Budget Visualizer](https://rxlee123.github.io/tools/rag-chunk-visualizer.html): compare four chunking strategies, inspect overlap and estimate token usage.
+- [MCP Tool Description Quality (TDQS) Scorer](https://rxlee123.github.io/tools/mcp-tdqs-scorer.html): find vague descriptions and missing examples in `tools/list` JSON. [Offline Python CLI](https://gist.github.com/rxlee123/2a8983b7045db001c60e654a8358eb1c).
 - [MCP Tool-Schema Contract Linter](https://rxlee123.github.io/tools/mcp-schema-linter.html): checks a tools/list manifest for schema and naming errors.
 - [MCP Guard Policy Simulator](https://rxlee123.github.io/tools/mcp-guard-policy-simulator.html): try an MCP tool call against a local policy.
 - [MCP Manifest Validator](https://rxlee123.github.io/tools/mcp-manifest-validator.html): validate an MCP manifest interactively in your browser.
