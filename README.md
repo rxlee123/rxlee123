@@ -152,3 +152,5 @@ The RannyX Engineering Studio takes a small number of fixed-scope MCP and agent-
 
 
 Context tools: [Gist #24 — rag_chunk_audit.py](https://gist.github.com/rxlee123/2aab5d272cfcfad0874947cb269df134) · [Gist #25 — llm_context_pack_audit.py](https://gist.github.com/rxlee123/4a3962216671001a1d60c12f3ebbd478).
+
+Tool #20: [LLM Context-Window Packer](https://rxlee123.github.io/tools/llm-context-window-packer.html) — fit prompts, RAG context, and tool output to a model budget.
