@@ -55,6 +55,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - Audit OpenTelemetry agent traces for slow spans and token costs with [Gist: `otel_agent_trace_audit.py`](https://gist.github.com/rxlee123/be57248c9ad90f9885aee3e291ab5961) (Python standard library).
 - [Catch structured-output regressions across prompt versions in CI](https://github.com/rxlee123/prompt-diff-core/blob/main/docs/guides/prompt-diff-structured-output-ci.md) · [Gist](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
 - Generate Docker configs for Claude Desktop, Cursor, VS Code, Windsurf or Cline with [Gist #22: `mcp_client_config_gen.py`](https://gist.github.com/rxlee123/cfa4d60e3a15b285dba38f2f7d2155d0) (Python 3.10+, standard library only).
+- [MCP Stdio Health Probe CLI](https://gist.github.com/rxlee123/e3f600e66ce439f06cbd54da51618377): measure cold-start and `tools/list` latency and check tool schemas in CI.
 - [Test any MCP server's stdio contract with a stdlib-only JSON-RPC harness](https://github.com/rxlee123/mcp-server-starter-core) · [Gist: `mcp_stdio_harness.py`](https://gist.github.com/rxlee123/aaf2970d3edab0b02518839c84a1ce0c)
 - [Gate agent PRs on schema drift, cost, and retry ratio with one workflow](https://github.com/rxlee123/prompt-diff-mcp-server) · [Gist: `agent-gates.yml`](https://gist.github.com/rxlee123/f07b02252b4582c448b61f45a00ab016)
 
@@ -65,6 +66,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [Agent & Prompt Eval Diff](https://rxlee123.github.io/tools/agent-eval-diff.html): compare pass rates, latency and tokens by case ID and export a Markdown regression report.
 - [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html): profile overlapping LLM, tool and retrieval calls from JSON or OpenTelemetry and estimate token costs.
 - [Agent CI Workflow Config Builder](https://rxlee123.github.io/tools/agent-ci-config-builder.html): generate CI workflow and `.mcp.json` for all ten live registry servers.
+- [Agent Tool-Loop Budget Guard](https://rxlee123.github.io/tools/agent-tool-loop-budget-guard.html): simulate context growth and see which tool call would exceed your budget.
 - [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html): monthly spend and retry waste per model.
 - [RAG Recall@k, MRR & nDCG@k Evaluator](https://rxlee123.github.io/tools/rag-eval-sandbox.html): per-query retrieval scores from JSON or JSONL.
 - [RAG Chunking & Context-Window Budget Visualizer](https://rxlee123.github.io/tools/rag-chunk-visualizer.html): compare four chunking strategies, inspect overlap and estimate token usage.
