@@ -51,6 +51,7 @@ The [homepage server section](https://rxlee123.github.io/#servers) includes Dock
 - [Find the slow step in a multi-step agent tool loop](https://github.com/rxlee123/agent-trace-core/blob/main/docs/guides/agent-trace-flamegraph-debugging.md) · [Gist](https://gist.github.com/rxlee123/19b337175333c36934224767084049de)
 - Audit OpenTelemetry agent traces for slow spans and token costs with [Gist: `otel_agent_trace_audit.py`](https://gist.github.com/rxlee123/be57248c9ad90f9885aee3e291ab5961) (Python standard library).
 - [Catch structured-output regressions across prompt versions in CI](https://github.com/rxlee123/prompt-diff-core/blob/main/docs/guides/prompt-diff-structured-output-ci.md) · [Gist](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
+- Generate Docker configs for Claude Desktop, Cursor, VS Code, Windsurf or Cline with [Gist #22: `mcp_client_config_gen.py`](https://gist.github.com/rxlee123/cfa4d60e3a15b285dba38f2f7d2155d0) (Python 3.10+, standard library only).
 - [Test any MCP server's stdio contract with a stdlib-only JSON-RPC harness](https://github.com/rxlee123/mcp-server-starter-core) · [Gist: `mcp_stdio_harness.py`](https://gist.github.com/rxlee123/aaf2970d3edab0b02518839c84a1ce0c)
 - [Gate agent PRs on schema drift, cost, and retry ratio with one workflow](https://github.com/rxlee123/prompt-diff-mcp-server) · [Gist: `agent-gates.yml`](https://gist.github.com/rxlee123/f07b02252b4582c448b61f45a00ab016)
 
