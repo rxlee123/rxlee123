@@ -115,6 +115,8 @@ Run a monitor from the [RannyX Apify Store](https://apify.com/rannyx):
 - [Grants.gov opportunities](https://apify.com/rannyx/public-grants-opportunity-monitor) · [ClinicalTrials.gov study updates](https://apify.com/rannyx/clinicaltrials-monitor) · [Federal Register notices](https://apify.com/rannyx/us-federal-register-monitor)
 - [FDA recalls](https://apify.com/rannyx/openfda-recall-monitor) · [OpenAlex research papers](https://apify.com/rannyx/openalex-research-monitor)
 
+Compare monthly costs for different schedules with the [Apify PPE & Data-Monitor Cost Calculator](https://rxlee123.github.io/tools/apify-ppe-roi-calculator.html).
+
 Export new or changed records as Markdown, JSON, or Slack payloads with [Gist #21: `apify_monitor_client.py`](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) (Python standard library).
 
 ## Data & research monitors
