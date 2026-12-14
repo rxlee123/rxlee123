@@ -25,7 +25,7 @@ Use these Docker commands in a terminal or configure them in `.mcp.json`, Claude
 
 ## RannyX AI Agent & MCP Engineering Suite
 
-All five Python tools run locally under MIT. [Compare the free cores and optional Pro kits](https://rxlee123.github.io/). Prices are one-time purchases on Gumroad.
+All seven Python cores run locally under MIT. [Compare the free cores and optional Pro kits](https://rxlee123.github.io/). **9 live products on Gumroad:** seven individual kits and two bundles, each a one-time purchase.
 
 | MIT core | What it checks | Pro kit (USD) |
 | --- | --- | --- |
@@ -34,7 +34,10 @@ All five Python tools run locally under MIT. [Compare the free cores and optiona
 | [mcp-server-starter-core](https://github.com/rxlee123/mcp-server-starter-core) | Runs a local MCP server and checks five protocol expectations over stdio. | [MCP Server Production Starter · $19](https://rxlee3.gumroad.com/l/cjxqmp) |
 | [llm-cost-core](https://github.com/rxlee123/llm-cost-core) | Estimates token spend from JSONL usage logs. | [LLM Cost & Retry-Storm Profiler · $19](https://rxlee3.gumroad.com/l/qnrdk) |
 | [rag-eval-core](https://github.com/rxlee123/rag-eval-core) | Measures Recall@k and MRR@k on recorded search results. | [RAG & Chunking Eval · $19](https://rxlee3.gumroad.com/l/svysul) |
-| **Complete 5-in-1 Suite Bundle** | All five Pro kits in one download. Save $52 compared with buying separately. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
+| [agent-trace-core](https://github.com/rxlee123/agent-trace-core) | Validates recorded spans and shows a timeline of tool calls. | [AgentTrace Pro Kit · $19](https://rxlee3.gumroad.com/l/bnngl) |
+| [prompt-diff-core](https://github.com/rxlee123/prompt-diff-core) | Checks saved JSON outputs against a schema. | [PromptDiff Pro Kit · $19](https://rxlee3.gumroad.com/l/xeobr) |
+| **Complete 5-in-1 Suite Bundle** | The first five kits above, without AgentTrace or PromptDiff. | [Buy the bundle · $39](https://rxlee3.gumroad.com/l/qklfjg) |
+| **7-in-1 All-Access Suite** | All seven kits, including AgentTrace and PromptDiff. Save $80 compared with buying separately. | [Get all seven · $49](https://rxlee3.gumroad.com/l/memccg) |
 
 The [homepage server section](https://rxlee123.github.io/#servers) includes Docker commands and the ten-server `.mcp.json` snippet, alongside the [$15 MCP Guard](https://rxlee3.gumroad.com/l/qbytca), [$19 RAG Eval](https://rxlee3.gumroad.com/l/svysul), and [$39 Complete 5-in-1 Suite](https://rxlee3.gumroad.com/l/qklfjg). See `#services` for fixed-scope RannyX Studio work and the [MCP Migration Diff tool](https://rxlee123.github.io/tools/mcp-migration-diff.html).
 
@@ -99,10 +102,10 @@ Open a workflow example to see the required files and configure thresholds.
 | LLM Token Budget & Retry-Storm Gate | [`rxlee123/llm-cost-gate-action@v1`](https://github.com/rxlee123/llm-cost-gate-action) | [LLM Cost Pro Kit · $19](https://rxlee3.gumroad.com/l/qnrdk) |
 | RAG Recall/MRR/nDCG CI Gate | [`rxlee123/rag-eval-action@v1`](https://github.com/rxlee123/rag-eval-action) | [RAG Eval Pro Kit · $19](https://rxlee3.gumroad.com/l/svysul) |
 | MCP Contract Lint | [`rxlee123/mcp-contract-lint-action@v1`](https://github.com/rxlee123/mcp-contract-lint-action) | [MCP Server Production Starter · $19](https://rxlee3.gumroad.com/l/cjxqmp) |
-| Prompt Diff Structured Output Gate | [`rxlee123/prompt-diff-action@v1`](https://github.com/rxlee123/prompt-diff-action) | [Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg) |
-| Agent Trace Loop & Latency Gate | [`rxlee123/agent-trace-action@v1`](https://github.com/rxlee123/agent-trace-action) | [Complete Suite · $39](https://rxlee3.gumroad.com/l/qklfjg) |
+| Prompt Diff Structured Output Gate | [`rxlee123/prompt-diff-action@v1`](https://github.com/rxlee123/prompt-diff-action) | [PromptDiff Pro Kit · $19](https://rxlee3.gumroad.com/l/xeobr) |
+| Agent Trace Loop & Latency Gate | [`rxlee123/agent-trace-action@v1`](https://github.com/rxlee123/agent-trace-action) | [AgentTrace Pro Kit · $19](https://rxlee3.gumroad.com/l/bnngl) |
 
-**[Get the Complete 5-in-1 Suite Bundle · $39](https://rxlee3.gumroad.com/l/qklfjg)**
+[Complete 5-in-1 Suite · $39](https://rxlee3.gumroad.com/l/qklfjg) · [7-in-1 All-Access Suite with AgentTrace and PromptDiff · $49](https://rxlee3.gumroad.com/l/memccg)
 
 ## Data & research monitors
 
